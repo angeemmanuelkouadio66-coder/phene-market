@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phène Market — Épicerie en ligne</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <b class="logo">Phène <span>Market</span></b>
+  <button id="ouvrir" aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="compteur">0</b></button>
+</header>
+<div class="hero">
+  <h1>Vos saveurs préférées, livrées chez vous</h1>
+  <p>Biscuits, bonbons, épices, parfums et plus.</p>
+  <input id="recherche" type="search" placeholder="Rechercher un produit">
+</div>
+<main>
+  <div id="filtres"></div>
+  <div id="produits"></div>
+  <h2>Comment commander</h2>
+  <ol><li>Ajoutez vos articles au panier.</li><li>Indiquez votre nom et votre commune.</li><li>Envoyez la commande sur WhatsApp.</li></ol>
+</main>
+<footer>© Phène Market</footer>
+<div id="panier" hidden>
+  <header><button id="retour" aria-label="Retour"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><b>Mon panier</b><span></span></header>
+  <main>
+    <div id="lignes"></div>
+    <p><b id="total"></b></p>
+    <form id="commande">
+      <input name="nom" placeholder="Nom et prénom" required>
+      <input name="tel" type="tel" placeholder="Téléphone (10 chiffres)" pattern="[0-9 ]{10,14}" required>
+      <select name="commune" id="commune" required><option value="">Votre commune</option></select>
+      <textarea name="repere" placeholder="Quartier et repère" required></textarea>
+      <button class="btn">Commander sur WhatsApp</button>
+    </form>
+  </main>
+</div>
+<div id="info"></div>
+<script src="produits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
