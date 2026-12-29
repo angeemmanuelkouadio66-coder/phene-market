@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#fff;color:#1d1d1b}
+header{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px;background:#fff;border-bottom:3px solid #4a8c1c}
+header button{display:flex;gap:4px;background:none;border:0;color:#1d1d1b}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8}
+.logo{font-size:1.3rem;color:#8e1b2c}.logo span{color:#4a8c1c}
+.hero{padding:34px 18px;text-align:center;color:#fff;background:linear-gradient(135deg,#8e1b2c,#4a8c1c)}
+.hero p{margin:10px 0 18px}
+input,select,textarea{width:100%;padding:13px;margin-bottom:10px;border:1px solid #ccc;border-radius:12px;font-size:1rem}
+main{max-width:900px;margin:auto;padding:16px 12px}
+#filtres{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px}
+#filtres button{padding:9px 16px;border:1px solid #4a8c1c;border-radius:30px;background:#fff;white-space:nowrap;color:#1d1d1b}
+#filtres .actif{background:#4a8c1c;color:#fff}
+#produits{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+article{display:flex;flex-direction:column;min-width:0;padding:8px;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.1);animation:monter .6s both}
+article img,.vide{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.vide{display:flex;align-items:center;justify-content:center;background:#eef5e8;color:#4a8c1c;font-weight:700}
+article h3{font-size:.95rem;margin-top:8px}
+article p{color:#8e1b2c;font-weight:700;margin-top:auto}
+.btn{width:100%;margin-top:8px;padding:12px;border:0;border-radius:12px;background:#8e1b2c;color:#fff;font-weight:700}
+h2{margin:30px 0 10px}ol{padding-left:22px;line-height:2}
+footer{padding:24px;text-align:center;background:#f4f4f2}
+#panier{position:fixed;inset:0;z-index:5;overflow:auto;background:#fff}
+#panier[hidden]{display:none}
+.ligne{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid #eee}
+.ligne button{padding:6px 11px}
+#info{position:fixed;left:16px;right:16px;bottom:20px;z-index:9;padding:14px;border-radius:14px;background:#4a8c1c;color:#fff;text-align:center;font-weight:700;opacity:0;pointer-events:none;transition:.3s}
+#info.visible{opacity:1}
+@keyframes monter{from{opacity:0;transform:translateY(30px)}}
